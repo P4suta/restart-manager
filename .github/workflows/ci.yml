@@ -37,7 +37,7 @@ jobs:
       - run: actionlint
       - run: jq -L .github -n -e -f .github/check-required.jq
       - run: python -m pip install "reuse[charset-normalizer]==6.2.0"
-      - uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2.90.11
+      - uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
         with:
           tool: typos-cli@1.48.0
       - run: python -m reuse lint
@@ -55,7 +55,7 @@ jobs:
           persist-credentials: false
       - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master
         with:
-          toolchain: 1.100.0
+          toolchain: 1.100.1
           components: clippy,rustfmt
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
@@ -79,7 +79,7 @@ jobs:
         run: ./.github/scripts/test-package-consumer.ps1
       - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master
         with:
-          toolchain: 1.100.0
+          toolchain: 1.100.1
       - run: cargo +1.88.0 check --workspace --all-targets --locked
       - run: cargo +1.88.0 check --workspace --all-targets --all-features --locked
 

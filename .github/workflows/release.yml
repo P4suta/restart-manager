@@ -48,7 +48,7 @@ jobs:
           fetch-depth: 0
       - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master
         with:
-          toolchain: 1.100.0
+          toolchain: 1.100.1
           components: clippy,rustfmt
       - id: package
         name: Verify tag, manifest, lockfile, and changelog
@@ -142,7 +142,7 @@ jobs:
           fetch-depth: 0
       - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master
         with:
-          toolchain: 1.100.0
+          toolchain: 1.100.1
       - id: package
         name: Re-verify release metadata
         shell: pwsh
